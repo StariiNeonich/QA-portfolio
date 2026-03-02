@@ -1,0 +1,15 @@
+{
+  "TestCase_id":"1",
+  "Title":"Displaying calls",
+  "Steps":
+  {
+    "1":"Make onnet calls",
+    "2":"Make offnet calls",
+    "3":"Make international calls",
+    "4":"Make city calls",
+    "5":"Open the details page",
+    "6":"Enter MSISDN",
+    "7":"Send a request",
+  },
+  "Expected result":"All calls made with the correct billing are displayed."
+}
